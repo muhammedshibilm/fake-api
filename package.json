@@ -1,0 +1,13 @@
+{
+  "name": "fake-api",
+  "version": "1.0.0",
+  "description": "A tiny fake JSON API for demos, testing, and DigitalOcean App Platform deployments.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
